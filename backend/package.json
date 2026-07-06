@@ -41,7 +41,7 @@
     "jsonwebtoken": "^9.0.2",
     "kafkajs": "^2.2.4",
     "mathjs": "^15.2.0",
-    "mqtt": "^5.3.5",
+    "mqtt": "^5.15.2",
     "nodemailer": "^8.0.7",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
